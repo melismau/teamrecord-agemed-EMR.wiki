@@ -1,5 +1,5 @@
 ## 📚 Documentación
-- [[Home|Inicio]]
+- [[Home]]
 - [[Arquitectura del Sistema]]
 - [[NOM-004-SSA3-2012 - Cumplimiento]]
 - [[Modelo de Negocio]]
