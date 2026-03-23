@@ -371,11 +371,10 @@ flowchart LR
 
 ## 🔗 Documentos Relacionados
 
-- [Modelo Entidad-Relación (ERD)](./Base%20de%20Datos/Modelo%20Entidad-Relación.md)
-- [Diccionario de Datos](./Base%20de%20Datos/Diccionario%20de%20Datos.md)
-- [Cumplimiento NOM-004](./Cumplimiento%20NOM-004.md)
-- [Guía de Seguridad](./Seguridad.md)
-- [API Reference](./API%20Reference.md)
+- [[Modelo Entidad-Relación (ERD)|Modelo de Datos]]
+- [[API Reference]]
+- [[Seguridad y Cifrado]]
+- [[Cumplimiento NOM004]]
 
 ---
 
