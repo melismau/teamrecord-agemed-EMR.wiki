@@ -9,7 +9,7 @@
 - [[Guía de Despliegue]]
 
 ## 📋 Cumplimiento Normativo
-- [[Cumplimiento NOM-004]]
+- [[Cumplimiento NOM004]]
 - [[CIE-10 - Catálogo de Diagnósticos]]
 - [[Estrategia de Confidencialidad]]
 - [[Trazabilidad y Auditoría]]
