@@ -113,7 +113,6 @@ Demostrar que el sistema satisface todos los requisitos establecidos en la NOM-0
 ## 🔗 Documentos Relacionados
 
 - [[Modelo Entidad-Relación (ERD)|Modelo de Datos]]
-- [[Diccionario de Datos]]
 - [[Seguridad y Cifrado]]
 
 ---
