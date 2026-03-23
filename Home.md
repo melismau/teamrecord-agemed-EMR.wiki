@@ -12,7 +12,7 @@ Bienvenido a la documentación de MediFast, un MVP para captura ágil de expedie
 - [[Guía de Despliegue]]
 
 ### 📋 Cumplimiento Normativo
-- [[NOM-004-SSA3-2012 - Cumplimiento]]
+- [[Cumplimiento NOM-004]]
 - [[CIE-10 - Catálogo de Diagnósticos]]
 - [[Estrategia de Confidencialidad]]
 - [[Trazabilidad y Auditoría]]
