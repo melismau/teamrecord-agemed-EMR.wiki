@@ -326,11 +326,10 @@ O24.4,Diabetes mellitus gestacional,XV,F,15,50,false
 
 ## 🔗 Documentos Relacionados
 
-- [[Modelo Entidad-Relación (ERD)|Modelo de Datos]]
-- [[Diccionario de Datos]]
-- [[Cumplimiento NOM-004]]
 - [[Arquitectura del Sistema]]
+- [[Modelo Entidad-Relación (ERD)|Modelo de Datos]]
 - [[API Reference]]
+- [[Cumplimiento NOM004]]
 
 ---
 
