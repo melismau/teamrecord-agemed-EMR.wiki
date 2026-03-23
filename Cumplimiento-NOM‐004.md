@@ -112,10 +112,9 @@ Demostrar que el sistema satisface todos los requisitos establecidos en la NOM-0
 
 ## 🔗 Documentos Relacionados
 
-- [Modelo Entidad-Relación (ERD)](./Modelo%20Entidad-Relación.md)
-- [Diccionario de Datos](./Diccionario%20de%20Datos.md)
-- [Política de Seguridad y Confidencialidad](./Seguridad.md)
-- [Flujo de Firma Electrónica](./Firma%20Electrónica.md)
+- [[Modelo Entidad-Relación (ERD)|Modelo de Datos]]
+- [[Diccionario de Datos]]
+- [[Seguridad y Cifrado]]
 
 ---
 
