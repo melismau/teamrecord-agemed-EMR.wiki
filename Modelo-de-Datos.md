@@ -122,3 +122,134 @@ erDiagram
         DATE fecha
     }
 ```
+
+```mermaid
+erDiagram
+    EXPEDIENTE_CLINICO ||--|| FICHA_DE_IDENTIFICACION : _
+    EXPEDIENTE_CLINICO ||--|| ANTECEDENTES_HEREDOFAMILIARES : _
+    EXPEDIENTE_CLINICO ||--|| ANTECEDENTES_PATOLOGICOS : _
+    EXPEDIENTE_CLINICO ||--|| ANTECEDENTES_NO_PATOLOGICOS : _
+    EXPEDIENTE_CLINICO ||--|| PADECIMIENTO : _
+    EXPEDIENTE_CLINICO ||--|| INTERROGATORIO : _
+    EXPEDIENTE_CLINICO ||--|| EXPLORACION : _
+    EXPEDIENTE_CLINICO ||--|| DIAGNOSTICO : _
+
+    FICHA_DE_IDENTIFICACION {
+        VARCHAR nombre_completo
+        INT num_expediente
+        DATE fecha_nacimiento
+        ENUM sexo
+        ENUM estado_civil
+        ENUM escolaridad
+        VARCHAR ocupacion
+        VARCHAR lugar_nacimiento
+        VARCHAR lugar_residencia
+        VARCHAR telefono
+        VARCHAR domicilio
+        VARCHAR persona_responsable
+        ENUM es_indigena
+        VARCHAR pueblo_indigena
+        VARCHAR lengua_indigena
+        BOOL interprete
+    }
+
+    ANTECEDENTES_HEREDOFAMILIARES {
+        ENUM diabetes
+        ENUM cardiopatias
+        ENUM obesidad
+        ENUM hipertension
+        ENUM cancer
+        ENUM enfermedades_renales
+        ENUM enfermedades_pulmonares
+        ENUM enfermedades_neurologicas
+        TEXT enfermedades_otras
+    }
+
+    ANTECEDENTES_PATOLOGICOS {
+        TEXT enfermedades_cronicas
+        TEXT previas_cirugias
+        TEXT previas_hospitalizaciones
+        TEXT alergias
+        BOOL transfusiones_sanguineas
+        BOOL traumatismos_relevantes
+        TEXT medicamentos_actuales
+        ENUM consumo_tabaco
+        ENUM consumo_alcohol
+        INT frecuencia_tabaco
+        INT frecuencia_alcohol
+        INT anos_tabaco
+        INT anos_alcohol
+        TEXT consumo_frecuencia_anos_otros
+    }
+
+    ANTECEDENTES_NO_PATOLOGICOS {
+        TEXT alimentacion
+        TEXT actividad_fisica
+        TEXT vivienda
+        TEXT vacunaciones
+        TEXT antecedentes_ginico_obstreticos
+        TEXT riesgos_laborales
+    }
+
+    PADECIMIENTO {
+        TEXT motivo_consulta
+        TEXT descripcion_padecimiento
+        TEXT previos_tratamientos
+    }
+
+    INTERROGATORIO {
+        BOOL estado_cardiovascular
+        BOOL estado_respiratorio
+        BOOL estado_digestivo
+        BOOL estado_genitourinario
+        BOOL estado_musculo_esqueletico
+        BOOL estado_neurologico
+        BOOL estado_endocrino
+        BOOL estado_hematologico
+        BOOL estado_piel_anexos
+        BOOL estado_mental
+        BOOL estado_organos_sentidos
+        TEXT alteracion_cardiovascular
+        TEXT alteracion_respiratorio
+        TEXT alteracion_digestivo
+        TEXT alteracion_genitourinario
+        TEXT alteracion_musculo_esqueletico
+        TEXT alteracion_neurologico
+        TEXT alteracion_endocrino
+        TEXT alteracion_hematologico
+        TEXT alteracion_piel_anexos
+        TEXT alteracion_mental
+        TEXT alteracion_organos_sentidos
+    }
+
+    EXPLORACION {
+        TEXT habitus_exterior
+        INT signo_temperatura
+        INT signo_tension_arterial
+        INT signo_frecuencia_cardiaca
+        INT signo_frecuencia_respiratoria
+        INT signo_peso
+        INT signo_talla
+        INT signo_imc
+        INT signo_saturacion_oxigeno
+        TEXT exploracion_cabeza
+        TEXT exploracion_cuello
+        TEXT exploracion_torax
+        TEXT exploracion_abdomen
+        TEXT exploracion_miembros
+        TEXT exploracion_genitales
+    }
+
+    DIAGNOSTICO {
+        TEXT estudios_laboratorios
+        TEXT estudios_gabinete
+        TEXT diagnosticos
+        TEXT pronostico
+        TEXT indicacion_terapeutica
+        VARCHAR nombre_medico
+        BLOB firma_medico
+        INT cedula_medico
+        BLOB firma_paciente
+        VARCHAR nombre_responsable
+    }
+```
